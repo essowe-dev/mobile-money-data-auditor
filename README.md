@@ -1,5 +1,4 @@
-# mobile-money-data-auditor
-Script Python de nettoyage, déduplication et audit de transactions Mobile Money.
+
 # 📊 Mobile Money Data Auditor
 
 Script Python permettant de nettoyer, filtrer et auditer des données brutes de transactions Mobile Money (TMoney, Flooz) avant analyse.
@@ -17,6 +16,7 @@ Les exports bruts contiennent souvent des anomalies qui faussent les bilans fina
 - **Rapport d'audit :** Comptage précis des transactions rejetées.
 
 ## 🚀 Exemple d'utilisation
+
 ```python
 transactions_brutes = [
     {"id": "tx01", "reseau": " tmoney ", "montant": 5000},
